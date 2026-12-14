@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" data-view="app">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blender · Scene editor</title>
+    <meta name="description" content="Browser-based 3D modeling, sculpting, shading, animation and rendering. Opens and saves .blend files." />
+    <meta name="theme-color" content="#141517" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="manifest" href="./manifest.json" />
+    <style>
+      /* Hide any remaining AI Assistant UI */
+      .assistant-dock,
+      .assistant,
+      .tb-assistant,
+      .as-resize { display: none !important; }
+      .shell.with-assistant { --assistant-w: 0px !important; }
+    </style>
+    <script>
+      // Always start in the app (no landing page)
+      document.documentElement.dataset.view = 'app';
+      document.title = 'Blender · Scene editor';
+      // Ensure assistant dock stays closed
+      try { localStorage.setItem('p3d:assistant-dock', JSON.stringify({ open: false })); } catch (e) {}
+    </script>
+    <script type="module" crossorigin src="/assets/index-eR4lrJyi.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-L-XOidEN.css">
+  </head>
+  <body>
+    <noscript><p class="noscript">Blender needs JavaScript to run. Turn it on in your browser to open the app.</p></noscript>
+    <div id="app"></div>
+    <script type="application/json" id="app-files">["/assets/main-Bgw-ZRe_.js","/assets/main-vjqGruLe.css","/assets/rolldown-runtime-BpQH8Ho1.js","/assets/three.module-_jip3xNa.js","/assets/fflate.module-BVEkQMEg.js","/assets/puter-B1_Kkrv2.js","/assets/nodeprops.gen-XPiEBvNB.js","/assets/driverexpr-C8QEXw0x.js","/assets/assets-B9ZE95Fw.js","/assets/registry-Z0v2QHLE.js","/assets/rna-CC1u414y.js","/assets/curves-CwXj8iRc.js","/assets/container-C0ADWFZG.js","/assets/app-ChUMFdUK.js","/assets/curvedata-PwpPG31v.js","/assets/data-BBiGc5Zs.js","/assets/object-DrgjUK08.js","/assets/object-CnKTrEB8.css","/assets/types-BRhTuLfT.js","/assets/colormanage-Bgt3p2Iv.js","/assets/menu-rAPgnq4x.js"]</script>
+  </body>
+</html>

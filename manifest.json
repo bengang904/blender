@@ -1,0 +1,16 @@
+{
+  "name": "Blender",
+  "short_name": "Blender",
+  "description": "Browser-based 3D modeling, sculpting, shading, animation and rendering workspace.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#17191d",
+  "theme_color": "#17191d",
+  "orientation": "any",
+  "categories": [
+    "graphics",
+    "productivity"
+  ],
+  "lang": "en"
+}
